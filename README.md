@@ -4,6 +4,8 @@
 
 为中文拼音打字特别优化：点按空格选词、Ctrl+空格切输入法都不受影响。
 
+> **致谢与出处**：镜像打字这个方法不是我发明的。它叫 **Half-QWERTY**，由 **Edgar Matias、I. Scott MacKenzie 与 William Buxton** 于 1993 年在人机交互会议 INTERCHI '93 上提出（论文《Half-QWERTY: A One-handed Keyboard Facilitating Skill Transfer From QWERTY》），1996 年又有详细研究发表。我只是把这个方法改成了适合中文拼音打字的版本：处理了点按空格选词、Ctrl+空格切输入法、空格+Caps 回车这些中文输入场景的问题，并写成 AutoHotkey 脚本分享出来。方法的功劳归原作者。
+
 ## 适合谁
 
 - 右手要拿鼠标，左手打字的人
@@ -45,7 +47,7 @@
 
 ## 原理
 
-这是 Half-QWERTY 镜像打字法的中文拼音适配版。左手手指不用学新位置，原来右手打的键，镜像到左手对应的手指上，拼音肌肉记忆直接复用。
+这是 Half-QWERTY 镜像打字法（Matias、MacKenzie 与 Buxton，1993）的中文拼音适配版。左手手指不用学新位置，原来右手打的键，镜像到左手对应的手指上，拼音肌肉记忆直接复用。
 
 ## 开机自启
 
