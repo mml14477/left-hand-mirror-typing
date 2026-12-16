@@ -6,6 +6,14 @@
 
 > **致谢与出处**：镜像打字这个方法不是我发明的。它叫 **Half-QWERTY**，由 **Edgar Matias、I. Scott MacKenzie 与 William Buxton** 于 1993 年在人机交互会议 INTERCHI '93 上提出（论文《Half-QWERTY: A One-handed Keyboard Facilitating Skill Transfer From QWERTY》），1996 年又有详细研究发表。我只是把这个方法改成了适合中文拼音打字的版本：处理了点按空格选词、Ctrl+空格切输入法、空格+Caps 回车这些中文输入场景的问题，并写成 AutoHotkey 脚本分享出来。方法的功劳归原作者。
 
+## 在线练习网站
+
+👉 **https://mml14477.github.io/left-hand-mirror-typing/**
+
+不用下载，打开就能练：有键盘映射图、单字母 / 拼音词 / 拼音短句练习，还有童话故事、古诗、成语等题材练习，可以选练不练空格和标点。网站里也附了脚本代码，可以直接复制或下载。
+
+练习时建议先运行脚本再打开网站，这样打出来的就是镜像字符；不运行脚本也能在网页里模拟按住空格练习。
+
 ## 适合谁
 
 - 右手要拿鼠标，左手打字的人
